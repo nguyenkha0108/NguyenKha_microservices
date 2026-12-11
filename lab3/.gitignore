@@ -1,0 +1,17 @@
+# Java / Maven
+**/target/
+*.log
+
+# Node / Vite
+**/node_modules/
+**/dist/
+
+# Biến môi trường (không đưa lên GitHub)
+**/.env
+
+# IDE
+**/.idea/
+**/.vscode/
+
+# Cấu hình database có mật khẩu
+**/src/main/resources/application.properties
